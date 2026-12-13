@@ -1,0 +1,2750 @@
+[
+  {
+    "fish": 4,
+    "model": "iid",
+    "seed": null,
+    "split": "valid",
+    "nll": 3.6337099075317383,
+    "brier": 0.20600666105747223,
+    "predictive_nll": 3.619446277618408
+  },
+  {
+    "fish": 4,
+    "model": "markov",
+    "seed": null,
+    "split": "valid",
+    "nll": 2.8449084758758545,
+    "brier": 0.144039124250412,
+    "predictive_nll": 2.743000030517578
+  },
+  {
+    "fish": 4,
+    "model": "iid",
+    "seed": null,
+    "split": "test",
+    "nll": 3.853959083557129,
+    "brier": 0.22446632385253906,
+    "predictive_nll": 3.8473281860351562
+  },
+  {
+    "fish": 4,
+    "model": "markov",
+    "seed": null,
+    "split": "test",
+    "nll": 3.03909969329834,
+    "brier": 0.1571933776140213,
+    "predictive_nll": 2.9419312477111816
+  },
+  {
+    "fish": 7,
+    "model": "iid",
+    "seed": null,
+    "split": "valid",
+    "nll": 4.0918426513671875,
+    "brier": 0.24470214545726776,
+    "predictive_nll": 4.0949625968933105
+  },
+  {
+    "fish": 7,
+    "model": "markov",
+    "seed": null,
+    "split": "valid",
+    "nll": 2.995936632156372,
+    "brier": 0.15140731632709503,
+    "predictive_nll": 2.877289056777954
+  },
+  {
+    "fish": 7,
+    "model": "iid",
+    "seed": null,
+    "split": "test",
+    "nll": 4.04771614074707,
+    "brier": 0.24069514870643616,
+    "predictive_nll": 4.046459197998047
+  },
+  {
+    "fish": 7,
+    "model": "markov",
+    "seed": null,
+    "split": "test",
+    "nll": 2.9752719402313232,
+    "brier": 0.15019111335277557,
+    "predictive_nll": 2.854855537414551
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.4669480323791504,
+    "brier": 0.20442898571491241,
+    "predictive_nll": 3.453444242477417
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.755465507507324,
+    "brier": 0.22433839738368988,
+    "predictive_nll": 3.75002384185791,
+    "segment_nll": [
+      3.7181646823883057,
+      3.771221399307251,
+      3.760685920715332
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.3720543384552,
+    "brier": 0.20965361595153809,
+    "predictive_nll": 3.3602209091186523,
+    "min_mean": -2.528341293334961,
+    "max_mean": 2.2988967895507812,
+    "outside_unit_interval": 0.7440000176429749
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.608034133911133,
+    "brier": 0.22592714428901672,
+    "predictive_nll": 3.6074020862579346,
+    "segment_nll": [
+      3.523371696472168,
+      3.711941719055176,
+      3.5868911743164062
+    ],
+    "min_mean": -2.528341293334961,
+    "max_mean": 2.2988967895507812,
+    "outside_unit_interval": 0.7494999766349792
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.9584033489227295,
+    "brier": 0.15963253378868103,
+    "predictive_nll": 2.8983988761901855
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.217844009399414,
+    "brier": 0.17714884877204895,
+    "predictive_nll": 3.161527395248413,
+    "segment_nll": [
+      3.0064916610717773,
+      3.270145893096924,
+      3.2079451084136963
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.064298152923584,
+    "brier": 0.17045710980892181,
+    "predictive_nll": 3.0123841762542725
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.387929677963257,
+    "brier": 0.19263403117656708,
+    "predictive_nll": 3.345733404159546,
+    "segment_nll": [
+      3.2268049716949463,
+      3.4575037956237793,
+      3.352893352508545
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.525834321975708,
+    "brier": 0.12936219573020935,
+    "predictive_nll": 2.415757656097412,
+    "min_mean": -5.742437839508057,
+    "max_mean": 4.711610794067383,
+    "outside_unit_interval": 0.8575000166893005
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.678084373474121,
+    "brier": 0.13729678094387054,
+    "predictive_nll": 2.5669960975646973,
+    "segment_nll": [
+      2.495436668395996,
+      2.670041561126709,
+      2.535508871078491
+    ],
+    "min_mean": -5.944894790649414,
+    "max_mean": 4.877177715301514,
+    "outside_unit_interval": 0.8376666903495789
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.847472906112671,
+    "brier": 0.15273572504520416,
+    "predictive_nll": 2.7702536582946777,
+    "min_mean": -3.9050774574279785,
+    "max_mean": 3.4019293785095215,
+    "outside_unit_interval": 0.8040000200271606
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.9451048374176025,
+    "brier": 0.15892165899276733,
+    "predictive_nll": 2.8652477264404297,
+    "segment_nll": [
+      2.757423162460327,
+      3.0164144039154053,
+      2.821903944015503
+    ],
+    "min_mean": -3.9423253536224365,
+    "max_mean": 3.9798576831817627,
+    "outside_unit_interval": 0.8006666898727417
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.530017614364624,
+    "brier": 0.20290744304656982,
+    "predictive_nll": 3.5090906620025635
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.689239025115967,
+    "brier": 0.21600434184074402,
+    "predictive_nll": 3.6736068725585938,
+    "segment_nll": [
+      3.6857736110687256,
+      3.6886043548583984,
+      3.6464390754699707
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.526793956756592,
+    "brier": 0.2024252861738205,
+    "predictive_nll": 3.5052809715270996
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.6823222637176514,
+    "brier": 0.2152785062789917,
+    "predictive_nll": 3.6658408641815186,
+    "segment_nll": [
+      3.6795244216918945,
+      3.6805834770202637,
+      3.6374118328094482
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.6476328372955322,
+    "brier": 0.14001521468162537,
+    "predictive_nll": 2.555331230163574,
+    "min_mean": -5.769619464874268,
+    "max_mean": 5.253998756408691,
+    "outside_unit_interval": 0.8349999785423279
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.7705044746398926,
+    "brier": 0.14521624147891998,
+    "predictive_nll": 2.670883893966675,
+    "segment_nll": [
+      2.565831184387207,
+      2.834568977355957,
+      2.6122512817382812
+    ],
+    "min_mean": -6.127560138702393,
+    "max_mean": 5.2275261878967285,
+    "outside_unit_interval": 0.8358333110809326
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.051543712615967,
+    "brier": 0.16965091228485107,
+    "predictive_nll": 2.9987761974334717
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3804678916931152,
+    "brier": 0.19201922416687012,
+    "predictive_nll": 3.3386147022247314,
+    "segment_nll": [
+      3.220064878463745,
+      3.453364372253418,
+      3.3424136638641357
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.023253917694092,
+    "brier": 0.16704808175563812,
+    "predictive_nll": 2.968751907348633
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3623313903808594,
+    "brier": 0.19043079018592834,
+    "predictive_nll": 3.3194007873535156,
+    "segment_nll": [
+      3.199674129486084,
+      3.4220194816589355,
+      3.3365092277526855
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.0704855918884277,
+    "brier": 0.17080380022525787,
+    "predictive_nll": 3.0180273056030273
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3937010765075684,
+    "brier": 0.19312074780464172,
+    "predictive_nll": 3.3515443801879883,
+    "segment_nll": [
+      3.2351620197296143,
+      3.458939552307129,
+      3.360532760620117
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.0563910007476807,
+    "brier": 0.16782499849796295,
+    "predictive_nll": 3.0029590129852295
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3816945552825928,
+    "brier": 0.19093811511993408,
+    "predictive_nll": 3.338046073913574,
+    "segment_nll": [
+      3.2024483680725098,
+      3.457738161087036,
+      3.353952646255493
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.7755990028381348,
+    "brier": 0.14239980280399323,
+    "predictive_nll": 2.6749672889709473
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.903988838195801,
+    "brier": 0.14924710988998413,
+    "predictive_nll": 2.7736849784851074,
+    "segment_nll": [
+      2.7124717235565186,
+      2.916457176208496,
+      2.692124605178833
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.009753942489624,
+    "brier": 0.16391631960868835,
+    "predictive_nll": 2.9330108165740967
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.163783311843872,
+    "brier": 0.17434664070606232,
+    "predictive_nll": 3.0877201557159424,
+    "segment_nll": [
+      2.9418890476226807,
+      3.206235885620117,
+      3.1150355339050293
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.064298152923584,
+    "brier": 0.17045710980892181,
+    "predictive_nll": 3.0123841762542725,
+    "completion_brier": 0.17816926538944244,
+    "mean_brier": 0.21134020388126373
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.387929677963257,
+    "brier": 0.19263403117656708,
+    "predictive_nll": 3.345733404159546,
+    "segment_nll": [
+      3.2268049716949463,
+      3.4575037956237793,
+      3.352893352508545
+    ],
+    "completion_brier": 0.19958549737930298,
+    "mean_brier": 0.22260938584804535
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.056922197341919,
+    "brier": 0.16992591321468353,
+    "predictive_nll": 3.0034396648406982
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.384688377380371,
+    "brier": 0.19176144897937775,
+    "predictive_nll": 3.341447114944458,
+    "segment_nll": [
+      3.2209413051605225,
+      3.4563164710998535,
+      3.347083806991577
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.4695956707000732,
+    "brier": 0.20511513948440552,
+    "predictive_nll": 3.4562082290649414
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.7529561519622803,
+    "brier": 0.22424714267253876,
+    "predictive_nll": 3.7477972507476807,
+    "segment_nll": [
+      3.7085254192352295,
+      3.7756142616271973,
+      3.7592525482177734
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.356903314590454,
+    "brier": 0.2054397612810135,
+    "predictive_nll": 3.344456911087036,
+    "min_mean": -2.9648938179016113,
+    "max_mean": 2.324031114578247,
+    "outside_unit_interval": 0.8399999737739563
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.6046483516693115,
+    "brier": 0.22517478466033936,
+    "predictive_nll": 3.602417469024658,
+    "segment_nll": [
+      3.5459280014038086,
+      3.6713039875030518,
+      3.5900235176086426
+    ],
+    "min_mean": -2.9648938179016113,
+    "max_mean": 2.324031114578247,
+    "outside_unit_interval": 0.8036666512489319
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9554481506347656,
+    "brier": 0.16140681505203247,
+    "predictive_nll": 2.89412522315979
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.2068183422088623,
+    "brier": 0.17852209508419037,
+    "predictive_nll": 3.152341604232788,
+    "segment_nll": [
+      3.052672863006592,
+      3.253706216812134,
+      3.1506457328796387
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.076960802078247,
+    "brier": 0.17133651673793793,
+    "predictive_nll": 3.026122808456421
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3919599056243896,
+    "brier": 0.19291314482688904,
+    "predictive_nll": 3.3494644165039062,
+    "segment_nll": [
+      3.226670742034912,
+      3.464569330215454,
+      3.357154130935669
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.496316432952881,
+    "brier": 0.12673193216323853,
+    "predictive_nll": 2.3797855377197266,
+    "min_mean": -5.332701206207275,
+    "max_mean": 4.960865020751953,
+    "outside_unit_interval": 0.8495000004768372
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.655630588531494,
+    "brier": 0.13580727577209473,
+    "predictive_nll": 2.5430376529693604,
+    "segment_nll": [
+      2.475623607635498,
+      2.6515166759490967,
+      2.5019750595092773
+    ],
+    "min_mean": -5.505300521850586,
+    "max_mean": 4.825568199157715,
+    "outside_unit_interval": 0.8345000147819519
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.852036714553833,
+    "brier": 0.15298621356487274,
+    "predictive_nll": 2.7756197452545166,
+    "min_mean": -4.412088394165039,
+    "max_mean": 3.01750111579895,
+    "outside_unit_interval": 0.8149999976158142
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.9353079795837402,
+    "brier": 0.15790720283985138,
+    "predictive_nll": 2.8501956462860107,
+    "segment_nll": [
+      2.7529850006103516,
+      2.9852445125579834,
+      2.8123576641082764
+    ],
+    "min_mean": -4.66194486618042,
+    "max_mean": 3.394411325454712,
+    "outside_unit_interval": 0.7976666688919067
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.598165988922119,
+    "brier": 0.20920731127262115,
+    "predictive_nll": 3.5862362384796143
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.7787249088287354,
+    "brier": 0.2241593599319458,
+    "predictive_nll": 3.772982597351074,
+    "segment_nll": [
+      3.7547521591186523,
+      3.800659656524658,
+      3.763537645339966
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.5967955589294434,
+    "brier": 0.20882809162139893,
+    "predictive_nll": 3.584400177001953
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.774677038192749,
+    "brier": 0.2236742526292801,
+    "predictive_nll": 3.7683050632476807,
+    "segment_nll": [
+      3.7502574920654297,
+      3.7967443466186523,
+      3.7579145431518555
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.6680192947387695,
+    "brier": 0.14096231758594513,
+    "predictive_nll": 2.5776028633117676,
+    "min_mean": -5.154250144958496,
+    "max_mean": 4.9264116287231445,
+    "outside_unit_interval": 0.8199999928474426
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.7820842266082764,
+    "brier": 0.14528413116931915,
+    "predictive_nll": 2.685535192489624,
+    "segment_nll": [
+      2.555912733078003,
+      2.8541066646575928,
+      2.6465842723846436
+    ],
+    "min_mean": -5.458087921142578,
+    "max_mean": 4.912288188934326,
+    "outside_unit_interval": 0.8076666593551636
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0673134326934814,
+    "brier": 0.1707327961921692,
+    "predictive_nll": 3.015071153640747
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.38500714302063,
+    "brier": 0.19246473908424377,
+    "predictive_nll": 3.3428099155426025,
+    "segment_nll": [
+      3.2227120399475098,
+      3.4585154056549072,
+      3.347201108932495
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0679659843444824,
+    "brier": 0.1704990267753601,
+    "predictive_nll": 3.016636610031128
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3897695541381836,
+    "brier": 0.19283178448677063,
+    "predictive_nll": 3.3485488891601562,
+    "segment_nll": [
+      3.222297191619873,
+      3.4645931720733643,
+      3.3587570190429688
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0486202239990234,
+    "brier": 0.16917845606803894,
+    "predictive_nll": 2.9963696002960205
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.370802640914917,
+    "brier": 0.19131460785865784,
+    "predictive_nll": 3.3296120166778564,
+    "segment_nll": [
+      3.214082956314087,
+      3.4423041343688965,
+      3.3324501514434814
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0671586990356445,
+    "brier": 0.1689004898071289,
+    "predictive_nll": 3.0147159099578857
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3828213214874268,
+    "brier": 0.19111542403697968,
+    "predictive_nll": 3.33966064453125,
+    "segment_nll": [
+      3.207972526550293,
+      3.459859848022461,
+      3.351149559020996
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.7466936111450195,
+    "brier": 0.14158925414085388,
+    "predictive_nll": 2.6485276222229004
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.8843719959259033,
+    "brier": 0.1485348343849182,
+    "predictive_nll": 2.760113000869751,
+    "segment_nll": [
+      2.702852487564087,
+      2.8846793174743652,
+      2.69280743598938
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.089233875274658,
+    "brier": 0.17299345135688782,
+    "predictive_nll": 3.0284738540649414
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3182530403137207,
+    "brier": 0.18735960125923157,
+    "predictive_nll": 3.2580466270446777,
+    "segment_nll": [
+      3.305917978286743,
+      3.285938024520874,
+      3.1822822093963623
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.076960802078247,
+    "brier": 0.17133651673793793,
+    "predictive_nll": 3.026122808456421,
+    "completion_brier": 0.18121615052223206,
+    "mean_brier": 0.21134020388126373
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3919599056243896,
+    "brier": 0.19291314482688904,
+    "predictive_nll": 3.3494644165039062,
+    "segment_nll": [
+      3.226670742034912,
+      3.464569330215454,
+      3.357154130935669
+    ],
+    "completion_brier": 0.19906553626060486,
+    "mean_brier": 0.22260938584804535
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0694358348846436,
+    "brier": 0.17084209620952606,
+    "predictive_nll": 3.0170490741729736
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.3872570991516113,
+    "brier": 0.1919698715209961,
+    "predictive_nll": 3.3437743186950684,
+    "segment_nll": [
+      3.222264051437378,
+      3.4607181549072266,
+      3.348339557647705
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.452249050140381,
+    "brier": 0.20595970749855042,
+    "predictive_nll": 3.4390828609466553
+  },
+  {
+    "fish": 4,
+    "model": "static",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.7264885902404785,
+    "brier": 0.22451449930667877,
+    "predictive_nll": 3.7217864990234375,
+    "segment_nll": [
+      3.6798384189605713,
+      3.7588398456573486,
+      3.7266809940338135
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.352159023284912,
+    "brier": 0.2044437825679779,
+    "predictive_nll": 3.3378591537475586,
+    "min_mean": -2.099682569503784,
+    "max_mean": 2.207988739013672,
+    "outside_unit_interval": 0.6679999828338623
+  },
+  {
+    "fish": 4,
+    "model": "static_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.610058307647705,
+    "brier": 0.2252570539712906,
+    "predictive_nll": 3.6086668968200684,
+    "segment_nll": [
+      3.556710720062256,
+      3.672208070755005,
+      3.5970799922943115
+    ],
+    "min_mean": -2.099682569503784,
+    "max_mean": 2.207988739013672,
+    "outside_unit_interval": 0.6953333616256714
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.9148120880126953,
+    "brier": 0.15633510053157806,
+    "predictive_nll": 2.8457143306732178
+  },
+  {
+    "fish": 4,
+    "model": "diagonal",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.121884822845459,
+    "brier": 0.1708904355764389,
+    "predictive_nll": 3.06272029876709,
+    "segment_nll": [
+      2.979212999343872,
+      3.1661479473114014,
+      3.0428006649017334
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.0545592308044434,
+    "brier": 0.17013134062290192,
+    "predictive_nll": 3.0024681091308594
+  },
+  {
+    "fish": 4,
+    "model": "binary",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3694372177124023,
+    "brier": 0.19163112342357635,
+    "predictive_nll": 3.3288166522979736,
+    "segment_nll": [
+      3.2132270336151123,
+      3.444955825805664,
+      3.3282673358917236
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.4927453994750977,
+    "brier": 0.12653253972530365,
+    "predictive_nll": 2.3752329349517822,
+    "min_mean": -5.018706798553467,
+    "max_mean": 5.393701553344727,
+    "outside_unit_interval": 0.8140000104904175
+  },
+  {
+    "fish": 4,
+    "model": "diagonal_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.649698495864868,
+    "brier": 0.1356445848941803,
+    "predictive_nll": 2.5341949462890625,
+    "segment_nll": [
+      2.466034412384033,
+      2.6378440856933594,
+      2.4987051486968994
+    ],
+    "min_mean": -5.207999229431152,
+    "max_mean": 5.596237659454346,
+    "outside_unit_interval": 0.8324999809265137
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.8392210006713867,
+    "brier": 0.15196894109249115,
+    "predictive_nll": 2.7589802742004395,
+    "min_mean": -5.183105945587158,
+    "max_mean": 3.2954843044281006,
+    "outside_unit_interval": 0.7739999890327454
+  },
+  {
+    "fish": 4,
+    "model": "recurrent_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.9382565021514893,
+    "brier": 0.15797047317028046,
+    "predictive_nll": 2.855025053024292,
+    "segment_nll": [
+      2.769186019897461,
+      2.9879748821258545,
+      2.807912826538086
+    ],
+    "min_mean": -5.168476104736328,
+    "max_mean": 4.11767053604126,
+    "outside_unit_interval": 0.7676666378974915
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.238978624343872,
+    "brier": 0.1773947924375534,
+    "predictive_nll": 3.192645311355591
+  },
+  {
+    "fish": 4,
+    "model": "transfer_frozen",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.4884564876556396,
+    "brier": 0.19805780053138733,
+    "predictive_nll": 3.4536473751068115,
+    "segment_nll": [
+      3.3261144161224365,
+      3.585232973098755,
+      3.449594736099243
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.230179786682129,
+    "brier": 0.17678843438625336,
+    "predictive_nll": 3.1831398010253906
+  },
+  {
+    "fish": 4,
+    "model": "transfer_slow",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.484410524368286,
+    "brier": 0.19778327643871307,
+    "predictive_nll": 3.449371099472046,
+    "segment_nll": [
+      3.3206987380981445,
+      3.581414222717285,
+      3.445998191833496
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.7389516830444336,
+    "brier": 0.14557278156280518,
+    "predictive_nll": 2.6489148139953613,
+    "min_mean": -6.976369380950928,
+    "max_mean": 4.134169578552246,
+    "outside_unit_interval": 0.8054999709129333
+  },
+  {
+    "fish": 4,
+    "model": "joint_pretrained",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.861820697784424,
+    "brier": 0.15176786482334137,
+    "predictive_nll": 2.7704410552978516,
+    "segment_nll": [
+      2.657620429992676,
+      2.8981149196624756,
+      2.7555885314941406
+    ],
+    "min_mean": -7.121919631958008,
+    "max_mean": 4.4758124351501465,
+    "outside_unit_interval": 0.7931666374206543
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.0200157165527344,
+    "brier": 0.16690705716609955,
+    "predictive_nll": 2.964826822280884
+  },
+  {
+    "fish": 4,
+    "model": "multilag",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3384199142456055,
+    "brier": 0.1885409653186798,
+    "predictive_nll": 3.2971031665802,
+    "segment_nll": [
+      3.177112579345703,
+      3.4252588748931885,
+      3.2889392375946045
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.95538330078125,
+    "brier": 0.1611272692680359,
+    "predictive_nll": 2.891968250274658
+  },
+  {
+    "fish": 4,
+    "model": "causal_attention",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.2152886390686035,
+    "brier": 0.17924176156520844,
+    "predictive_nll": 3.164609432220459,
+    "segment_nll": [
+      3.054933547973633,
+      3.2715537548065186,
+      3.167344093322754
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.0641582012176514,
+    "brier": 0.17075030505657196,
+    "predictive_nll": 3.0118746757507324
+  },
+  {
+    "fish": 4,
+    "model": "learned_graph",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3801019191741943,
+    "brier": 0.19238504767417908,
+    "predictive_nll": 3.338690996170044,
+    "segment_nll": [
+      3.2219321727752686,
+      3.452235221862793,
+      3.341907501220703
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.07525372505188,
+    "brier": 0.16982068121433258,
+    "predictive_nll": 3.0240581035614014
+  },
+  {
+    "fish": 4,
+    "model": "fixed_graph",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3977248668670654,
+    "brier": 0.1925734430551529,
+    "predictive_nll": 3.3568832874298096,
+    "segment_nll": [
+      3.2285687923431396,
+      3.479543447494507,
+      3.3625364303588867
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.750946283340454,
+    "brier": 0.14221195876598358,
+    "predictive_nll": 2.6558055877685547
+  },
+  {
+    "fish": 4,
+    "model": "observed",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.8857829570770264,
+    "brier": 0.14874471724033356,
+    "predictive_nll": 2.7636148929595947,
+    "segment_nll": [
+      2.698775053024292,
+      2.884669303894043,
+      2.7074010372161865
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.1647298336029053,
+    "brier": 0.17872890830039978,
+    "predictive_nll": 3.111128568649292
+  },
+  {
+    "fish": 4,
+    "model": "reservoir",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.4086976051330566,
+    "brier": 0.19723087549209595,
+    "predictive_nll": 3.3638522624969482,
+    "segment_nll": [
+      3.2614967823028564,
+      3.5029635429382324,
+      3.3270974159240723
+    ]
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.0545592308044434,
+    "brier": 0.17013134062290192,
+    "predictive_nll": 3.0024681091308594,
+    "completion_brier": 0.17909765243530273,
+    "mean_brier": 0.21134020388126373
+  },
+  {
+    "fish": 4,
+    "model": "multimodal",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3694372177124023,
+    "brier": 0.19163112342357635,
+    "predictive_nll": 3.3288166522979736,
+    "segment_nll": [
+      3.2132270336151123,
+      3.444955825805664,
+      3.3282673358917236
+    ],
+    "completion_brier": 0.1972717046737671,
+    "mean_brier": 0.22260938584804535
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.056309223175049,
+    "brier": 0.17014169692993164,
+    "predictive_nll": 3.0037872791290283
+  },
+  {
+    "fish": 4,
+    "model": "TRBM",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.3736231327056885,
+    "brier": 0.19135260581970215,
+    "predictive_nll": 3.332587480545044,
+    "segment_nll": [
+      3.2137997150421143,
+      3.449069023132324,
+      3.3348944187164307
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.3858933448791504,
+    "brier": 0.24536553025245667,
+    "predictive_nll": 3.380701780319214
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.279121160507202,
+    "brier": 0.2420727014541626,
+    "predictive_nll": 3.2843594551086426,
+    "segment_nll": [
+      3.180447816848755,
+      3.3116648197174072,
+      3.3609635829925537
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.2815663814544678,
+    "brier": 0.2454240322113037,
+    "predictive_nll": 3.27258563041687,
+    "min_mean": -2.6201398372650146,
+    "max_mean": 2.4240188598632812,
+    "outside_unit_interval": 0.7663333415985107
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.180401563644409,
+    "brier": 0.2402460277080536,
+    "predictive_nll": 3.1847527027130127,
+    "segment_nll": [
+      3.0819296836853027,
+      3.176647186279297,
+      3.2956764698028564
+    ],
+    "min_mean": -2.6201398372650146,
+    "max_mean": 2.4240188598632812,
+    "outside_unit_interval": 0.7597777843475342
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.929276466369629,
+    "brier": 0.16260871291160583,
+    "predictive_nll": 2.8700737953186035
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.8226258754730225,
+    "brier": 0.15835924446582794,
+    "predictive_nll": 2.7732064723968506,
+    "segment_nll": [
+      2.6475088596343994,
+      2.7779312133789062,
+      2.894181489944458
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.924384355545044,
+    "brier": 0.1625806838274002,
+    "predictive_nll": 2.8666458129882812
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.8302104473114014,
+    "brier": 0.15951880812644958,
+    "predictive_nll": 2.7830729484558105,
+    "segment_nll": [
+      2.6517295837402344,
+      2.795271396636963,
+      2.902217388153076
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.382016658782959,
+    "brier": 0.12118125706911087,
+    "predictive_nll": 2.2683799266815186,
+    "min_mean": -5.23141622543335,
+    "max_mean": 3.4995176792144775,
+    "outside_unit_interval": 0.8893333077430725
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.337958812713623,
+    "brier": 0.12240440398454666,
+    "predictive_nll": 2.238377809524536,
+    "segment_nll": [
+      2.172067165374756,
+      2.2191648483276367,
+      2.323899984359741
+    ],
+    "min_mean": -4.747763156890869,
+    "max_mean": 3.5178043842315674,
+    "outside_unit_interval": 0.8877778053283691
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.5393571853637695,
+    "brier": 0.1305542290210724,
+    "predictive_nll": 2.440272569656372,
+    "min_mean": -3.582190752029419,
+    "max_mean": 2.9393205642700195,
+    "outside_unit_interval": 0.8209999799728394
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.439821481704712,
+    "brier": 0.1286211907863617,
+    "predictive_nll": 2.3489184379577637,
+    "segment_nll": [
+      2.321467876434326,
+      2.298095226287842,
+      2.4271934032440186
+    ],
+    "min_mean": -3.583930015563965,
+    "max_mean": 2.9393205642700195,
+    "outside_unit_interval": 0.8255555629730225
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.4281692504882812,
+    "brier": 0.1926259845495224,
+    "predictive_nll": 3.3795955181121826
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3908631801605225,
+    "brier": 0.19014200568199158,
+    "predictive_nll": 3.3425612449645996,
+    "segment_nll": [
+      3.274101495742798,
+      3.388423442840576,
+      3.365163564682007
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 11,
+    "split": "valid",
+    "nll": 3.406442642211914,
+    "brier": 0.19079431891441345,
+    "predictive_nll": 3.3563191890716553
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.3683769702911377,
+    "brier": 0.1883683204650879,
+    "predictive_nll": 3.3188250064849854,
+    "segment_nll": [
+      3.2481400966644287,
+      3.367676258087158,
+      3.340662717819214
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.5262951850891113,
+    "brier": 0.13223497569561005,
+    "predictive_nll": 2.4270427227020264,
+    "min_mean": -5.277320384979248,
+    "max_mean": 3.5943820476531982,
+    "outside_unit_interval": 0.8263333439826965
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.427607536315918,
+    "brier": 0.12945209443569183,
+    "predictive_nll": 2.338244676589966,
+    "segment_nll": [
+      2.308828353881836,
+      2.2805075645446777,
+      2.4253973960876465
+    ],
+    "min_mean": -5.300258636474609,
+    "max_mean": 3.5857644081115723,
+    "outside_unit_interval": 0.8195555806159973
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.9017510414123535,
+    "brier": 0.16146497428417206,
+    "predictive_nll": 2.841808795928955
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.784454107284546,
+    "brier": 0.15702779591083527,
+    "predictive_nll": 2.7346224784851074,
+    "segment_nll": [
+      2.601733684539795,
+      2.745603322982788,
+      2.85653018951416
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.9019484519958496,
+    "brier": 0.1610563099384308,
+    "predictive_nll": 2.842036247253418
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.810394525527954,
+    "brier": 0.15838631987571716,
+    "predictive_nll": 2.761472225189209,
+    "segment_nll": [
+      2.6419928073883057,
+      2.763037919998169,
+      2.8793845176696777
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.967287063598633,
+    "brier": 0.16577257215976715,
+    "predictive_nll": 2.9120171070098877
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.8680717945098877,
+    "brier": 0.16249553859233856,
+    "predictive_nll": 2.8221688270568848,
+    "segment_nll": [
+      2.686558961868286,
+      2.839573860168457,
+      2.9403724670410156
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.7334883213043213,
+    "brier": 0.1451997309923172,
+    "predictive_nll": 2.6523234844207764
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.6470751762390137,
+    "brier": 0.1416374146938324,
+    "predictive_nll": 2.5758442878723145,
+    "segment_nll": [
+      2.511945962905884,
+      2.555097818374634,
+      2.660492181777954
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.50655198097229,
+    "brier": 0.12875275313854218,
+    "predictive_nll": 2.374411106109619
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.48551607131958,
+    "brier": 0.1313033550977707,
+    "predictive_nll": 2.3645195960998535,
+    "segment_nll": [
+      2.2756152153015137,
+      2.342712163925171,
+      2.4752328395843506
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.8044533729553223,
+    "brier": 0.15596236288547516,
+    "predictive_nll": 2.7252755165100098
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.705510377883911,
+    "brier": 0.15314191579818726,
+    "predictive_nll": 2.627950668334961,
+    "segment_nll": [
+      2.5027241706848145,
+      2.616562843322754,
+      2.7645680904388428
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.924384355545044,
+    "brier": 0.1625806838274002,
+    "predictive_nll": 2.8666458129882812,
+    "completion_brier": 0.1709796041250229,
+    "mean_brier": 0.2412588745355606
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.8302104473114014,
+    "brier": 0.15951880812644958,
+    "predictive_nll": 2.7830729484558105,
+    "segment_nll": [
+      2.6517295837402344,
+      2.795271396636963,
+      2.902217388153076
+    ],
+    "completion_brier": 0.16480077803134918,
+    "mean_brier": 0.23650428652763367
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.8956425189971924,
+    "brier": 0.15987753868103027,
+    "predictive_nll": 2.8349647521972656
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.7922565937042236,
+    "brier": 0.15613780915737152,
+    "predictive_nll": 2.742053270339966,
+    "segment_nll": [
+      2.6115591526031494,
+      2.7591512203216553,
+      2.8554465770721436
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.3757383823394775,
+    "brier": 0.24589970707893372,
+    "predictive_nll": 3.3696141242980957
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.2581446170806885,
+    "brier": 0.23965340852737427,
+    "predictive_nll": 3.262579917907715,
+    "segment_nll": [
+      3.10665225982666,
+      3.2913436889648438,
+      3.3897454738616943
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.3450863361358643,
+    "brier": 0.2621351480484009,
+    "predictive_nll": 3.3364830017089844,
+    "min_mean": -2.3561787605285645,
+    "max_mean": 2.0539703369140625,
+    "outside_unit_interval": 0.8166666626930237
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.260462999343872,
+    "brier": 0.26285937428474426,
+    "predictive_nll": 3.2660529613494873,
+    "segment_nll": [
+      3.2748870849609375,
+      3.2277355194091797,
+      3.2955362796783447
+    ],
+    "min_mean": -2.3561787605285645,
+    "max_mean": 2.0539703369140625,
+    "outside_unit_interval": 0.8378888964653015
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.7885231971740723,
+    "brier": 0.15094786882400513,
+    "predictive_nll": 2.7173593044281006
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.6541662216186523,
+    "brier": 0.14529520273208618,
+    "predictive_nll": 2.5924925804138184,
+    "segment_nll": [
+      2.4900054931640625,
+      2.570950984954834,
+      2.716522693634033
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9269297122955322,
+    "brier": 0.16387975215911865,
+    "predictive_nll": 2.8712358474731445
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.847076177597046,
+    "brier": 0.1612379252910614,
+    "predictive_nll": 2.803262948989868,
+    "segment_nll": [
+      2.6737639904022217,
+      2.8009908199310303,
+      2.9350364208221436
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.420623302459717,
+    "brier": 0.12403692305088043,
+    "predictive_nll": 2.304919958114624,
+    "min_mean": -4.7860565185546875,
+    "max_mean": 3.0218281745910645,
+    "outside_unit_interval": 0.8916666507720947
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.374988079071045,
+    "brier": 0.12473372370004654,
+    "predictive_nll": 2.275348424911499,
+    "segment_nll": [
+      2.1742286682128906,
+      2.258002519607544,
+      2.3938114643096924
+    ],
+    "min_mean": -4.795393466949463,
+    "max_mean": 3.0218281745910645,
+    "outside_unit_interval": 0.8848888874053955
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.631804943084717,
+    "brier": 0.14008043706417084,
+    "predictive_nll": 2.542030096054077,
+    "min_mean": -3.398329019546509,
+    "max_mean": 4.7763800621032715,
+    "outside_unit_interval": 0.8433333039283752
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.6007893085479736,
+    "brier": 0.1395310014486313,
+    "predictive_nll": 2.5225830078125,
+    "segment_nll": [
+      2.486102342605591,
+      2.454207181930542,
+      2.627440929412842
+    ],
+    "min_mean": -3.432894229888916,
+    "max_mean": 5.056213855743408,
+    "outside_unit_interval": 0.8328889012336731
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.306513786315918,
+    "brier": 0.18274293839931488,
+    "predictive_nll": 3.248616933822632
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.2782325744628906,
+    "brier": 0.18141476809978485,
+    "predictive_nll": 3.222503423690796,
+    "segment_nll": [
+      3.139542818069458,
+      3.245295524597168,
+      3.282670736312866
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.287106513977051,
+    "brier": 0.18130110204219818,
+    "predictive_nll": 3.2281947135925293
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.258573293685913,
+    "brier": 0.1800408512353897,
+    "predictive_nll": 3.2021923065185547,
+    "segment_nll": [
+      3.11824369430542,
+      3.225787401199341,
+      3.2625434398651123
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.5214920043945312,
+    "brier": 0.13186506927013397,
+    "predictive_nll": 2.421732187271118,
+    "min_mean": -4.568875789642334,
+    "max_mean": 3.0380003452301025,
+    "outside_unit_interval": 0.871999979019165
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.43070650100708,
+    "brier": 0.12923692166805267,
+    "predictive_nll": 2.3402628898620605,
+    "segment_nll": [
+      2.2829694747924805,
+      2.2856807708740234,
+      2.4521379470825195
+    ],
+    "min_mean": -4.576659202575684,
+    "max_mean": 3.036151647567749,
+    "outside_unit_interval": 0.8690000176429749
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9038007259368896,
+    "brier": 0.16200755536556244,
+    "predictive_nll": 2.844576358795166
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.7924587726593018,
+    "brier": 0.1579243242740631,
+    "predictive_nll": 2.7444868087768555,
+    "segment_nll": [
+      2.601595878601074,
+      2.758329153060913,
+      2.8735363483428955
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.915644884109497,
+    "brier": 0.16254933178424835,
+    "predictive_nll": 2.8582675457000732
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.8195018768310547,
+    "brier": 0.15973471105098724,
+    "predictive_nll": 2.7731664180755615,
+    "segment_nll": [
+      2.6317994594573975,
+      2.780259847640991,
+      2.9074409008026123
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0507819652557373,
+    "brier": 0.17312690615653992,
+    "predictive_nll": 3.0038795471191406
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.9246633052825928,
+    "brier": 0.1666695773601532,
+    "predictive_nll": 2.880941390991211,
+    "segment_nll": [
+      2.700193405151367,
+      2.913709878921509,
+      3.0289201736450195
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0033199787139893,
+    "brier": 0.16856960952281952,
+    "predictive_nll": 2.95479679107666
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.913975715637207,
+    "brier": 0.16565044224262238,
+    "predictive_nll": 2.8732073307037354,
+    "segment_nll": [
+      2.7335426807403564,
+      2.88246488571167,
+      3.0036144256591797
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.530414342880249,
+    "brier": 0.12834472954273224,
+    "predictive_nll": 2.378514289855957
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.4946696758270264,
+    "brier": 0.12987670302391052,
+    "predictive_nll": 2.3542656898498535,
+    "segment_nll": [
+      2.2495570182800293,
+      2.336338996887207,
+      2.4769020080566406
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.0018975734710693,
+    "brier": 0.1961311399936676,
+    "predictive_nll": 2.9532439708709717
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.9093921184539795,
+    "brier": 0.18930058181285858,
+    "predictive_nll": 2.871670722961426,
+    "segment_nll": [
+      2.7539889812469482,
+      2.8711435794830322,
+      2.989877700805664
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9269297122955322,
+    "brier": 0.16387975215911865,
+    "predictive_nll": 2.8712358474731445,
+    "completion_brier": 0.17430251836776733,
+    "mean_brier": 0.2412588745355606
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.847076177597046,
+    "brier": 0.1612379252910614,
+    "predictive_nll": 2.803262948989868,
+    "segment_nll": [
+      2.6737639904022217,
+      2.8009908199310303,
+      2.9350364208221436
+    ],
+    "completion_brier": 0.16831395030021667,
+    "mean_brier": 0.23650428652763367
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9692068099975586,
+    "brier": 0.1643681526184082,
+    "predictive_nll": 2.918247699737549
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.890117883682251,
+    "brier": 0.1625150591135025,
+    "predictive_nll": 2.849665403366089,
+    "segment_nll": [
+      2.7155585289001465,
+      2.848271369934082,
+      2.9851675033569336
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.3897922039031982,
+    "brier": 0.24492469429969788,
+    "predictive_nll": 3.3844563961029053
+  },
+  {
+    "fish": 7,
+    "model": "static",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.281540870666504,
+    "brier": 0.2410261034965515,
+    "predictive_nll": 3.2869181632995605,
+    "segment_nll": [
+      3.1734824180603027,
+      3.31528902053833,
+      3.371983528137207
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.323218822479248,
+    "brier": 0.24569806456565857,
+    "predictive_nll": 3.3136379718780518,
+    "min_mean": -1.7290332317352295,
+    "max_mean": 1.9461352825164795,
+    "outside_unit_interval": 0.7730000019073486
+  },
+  {
+    "fish": 7,
+    "model": "static_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.2123191356658936,
+    "brier": 0.23954059183597565,
+    "predictive_nll": 3.2160820960998535,
+    "segment_nll": [
+      3.0944201946258545,
+      3.2237448692321777,
+      3.330080270767212
+    ],
+    "min_mean": -1.7290332317352295,
+    "max_mean": 1.9461352825164795,
+    "outside_unit_interval": 0.788777768611908
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.929141044616699,
+    "brier": 0.1621577888727188,
+    "predictive_nll": 2.8688602447509766
+  },
+  {
+    "fish": 7,
+    "model": "diagonal",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.820347547531128,
+    "brier": 0.15760141611099243,
+    "predictive_nll": 2.7692646980285645,
+    "segment_nll": [
+      2.638892412185669,
+      2.781226873397827,
+      2.8876724243164062
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.907834529876709,
+    "brier": 0.16134414076805115,
+    "predictive_nll": 2.847149610519409
+  },
+  {
+    "fish": 7,
+    "model": "binary",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.807873249053955,
+    "brier": 0.15726350247859955,
+    "predictive_nll": 2.7581934928894043,
+    "segment_nll": [
+      2.6294825077056885,
+      2.77227783203125,
+      2.872821092605591
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.396951198577881,
+    "brier": 0.12240609526634216,
+    "predictive_nll": 2.2816812992095947,
+    "min_mean": -4.574505805969238,
+    "max_mean": 4.635032653808594,
+    "outside_unit_interval": 0.8423333168029785
+  },
+  {
+    "fish": 7,
+    "model": "diagonal_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.349412202835083,
+    "brier": 0.12265582382678986,
+    "predictive_nll": 2.249748706817627,
+    "segment_nll": [
+      2.1733169555664062,
+      2.2216291427612305,
+      2.3542990684509277
+    ],
+    "min_mean": -4.574505805969238,
+    "max_mean": 4.612884521484375,
+    "outside_unit_interval": 0.8420000076293945
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.522108554840088,
+    "brier": 0.13158856332302094,
+    "predictive_nll": 2.4171993732452393,
+    "min_mean": -3.8173668384552,
+    "max_mean": 3.924933910369873,
+    "outside_unit_interval": 0.777999997138977
+  },
+  {
+    "fish": 7,
+    "model": "recurrent_drelu",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.4460368156433105,
+    "brier": 0.12939977645874023,
+    "predictive_nll": 2.349862575531006,
+    "segment_nll": [
+      2.3243913650512695,
+      2.2866241931915283,
+      2.4385721683502197
+    ],
+    "min_mean": -3.827155113220215,
+    "max_mean": 3.9061360359191895,
+    "outside_unit_interval": 0.7820000052452087
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.320101022720337,
+    "brier": 0.18303659558296204,
+    "predictive_nll": 3.26039457321167
+  },
+  {
+    "fish": 7,
+    "model": "transfer_frozen",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.2980029582977295,
+    "brier": 0.18191659450531006,
+    "predictive_nll": 3.2407031059265137,
+    "segment_nll": [
+      3.1803507804870605,
+      3.236286163330078,
+      3.305467367172241
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 47,
+    "split": "valid",
+    "nll": 3.2828850746154785,
+    "brier": 0.18054142594337463,
+    "predictive_nll": 3.2216970920562744
+  },
+  {
+    "fish": 7,
+    "model": "transfer_slow",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.260392904281616,
+    "brier": 0.17949454486370087,
+    "predictive_nll": 3.202134132385254,
+    "segment_nll": [
+      3.1389286518096924,
+      3.1981632709503174,
+      3.269308090209961
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.5248148441314697,
+    "brier": 0.1325966864824295,
+    "predictive_nll": 2.4203600883483887,
+    "min_mean": -4.610137462615967,
+    "max_mean": 3.4493539333343506,
+    "outside_unit_interval": 0.8513333201408386
+  },
+  {
+    "fish": 7,
+    "model": "joint_pretrained",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.441939115524292,
+    "brier": 0.12966853380203247,
+    "predictive_nll": 2.3452212810516357,
+    "segment_nll": [
+      2.3139636516571045,
+      2.2869749069213867,
+      2.4347245693206787
+    ],
+    "min_mean": -4.655761241912842,
+    "max_mean": 3.438138961791992,
+    "outside_unit_interval": 0.8565555810928345
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.897789478302002,
+    "brier": 0.16134865581989288,
+    "predictive_nll": 2.8356759548187256
+  },
+  {
+    "fish": 7,
+    "model": "multilag",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.7804534435272217,
+    "brier": 0.15614400804042816,
+    "predictive_nll": 2.729220151901245,
+    "segment_nll": [
+      2.5981388092041016,
+      2.7479867935180664,
+      2.8415355682373047
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.9102976322174072,
+    "brier": 0.1625089794397354,
+    "predictive_nll": 2.8486526012420654
+  },
+  {
+    "fish": 7,
+    "model": "causal_attention",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.8050537109375,
+    "brier": 0.15816161036491394,
+    "predictive_nll": 2.7548117637634277,
+    "segment_nll": [
+      2.6292874813079834,
+      2.7635955810546875,
+      2.871551513671875
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.913029670715332,
+    "brier": 0.16155147552490234,
+    "predictive_nll": 2.8529157638549805
+  },
+  {
+    "fish": 7,
+    "model": "learned_graph",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.815030336380005,
+    "brier": 0.15774770081043243,
+    "predictive_nll": 2.766002893447876,
+    "segment_nll": [
+      2.637544870376587,
+      2.778202533721924,
+      2.8822662830352783
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.9926400184631348,
+    "brier": 0.16762582957744598,
+    "predictive_nll": 2.9427194595336914
+  },
+  {
+    "fish": 7,
+    "model": "fixed_graph",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.9035022258758545,
+    "brier": 0.16490766406059265,
+    "predictive_nll": 2.8623294830322266,
+    "segment_nll": [
+      2.741032361984253,
+      2.861746311187744,
+      2.9842095375061035
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.5104784965515137,
+    "brier": 0.12923531234264374,
+    "predictive_nll": 2.372725009918213
+  },
+  {
+    "fish": 7,
+    "model": "observed",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.4871881008148193,
+    "brier": 0.13179320096969604,
+    "predictive_nll": 2.363844156265259,
+    "segment_nll": [
+      2.269683361053467,
+      2.3466525077819824,
+      2.4751973152160645
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.988525390625,
+    "brier": 0.175022691488266,
+    "predictive_nll": 2.925184488296509
+  },
+  {
+    "fish": 7,
+    "model": "reservoir",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.8853607177734375,
+    "brier": 0.1691807061433792,
+    "predictive_nll": 2.821840763092041,
+    "segment_nll": [
+      2.6842832565307617,
+      2.832634925842285,
+      2.948603868484497
+    ]
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.907834529876709,
+    "brier": 0.16134414076805115,
+    "predictive_nll": 2.847149610519409,
+    "completion_brier": 0.1710924506187439,
+    "mean_brier": 0.2412588745355606
+  },
+  {
+    "fish": 7,
+    "model": "multimodal",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.807873249053955,
+    "brier": 0.15726350247859955,
+    "predictive_nll": 2.7581934928894043,
+    "segment_nll": [
+      2.6294825077056885,
+      2.77227783203125,
+      2.872821092605591
+    ],
+    "completion_brier": 0.1632109433412552,
+    "mean_brier": 0.23650428652763367
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.8913424015045166,
+    "brier": 0.16022144258022308,
+    "predictive_nll": 2.8290979862213135
+  },
+  {
+    "fish": 7,
+    "model": "TRBM",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.7851037979125977,
+    "brier": 0.15603981912136078,
+    "predictive_nll": 2.734208583831787,
+    "segment_nll": [
+      2.6018130779266357,
+      2.7506825923919678,
+      2.8501288890838623
+    ]
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.998328924179077,
+    "brier": 0.16540062427520752,
+    "predictive_nll": 2.938098430633545
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 11,
+    "split": "test",
+    "nll": 3.0627694129943848,
+    "brier": 0.1703149974346161,
+    "predictive_nll": 3.012692451477051
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.757089138031006,
+    "brier": 0.14601446688175201,
+    "predictive_nll": 2.671586513519287
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.813961982727051,
+    "brier": 0.15049965679645538,
+    "predictive_nll": 2.7409780025482178
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 11,
+    "split": "valid",
+    "nll": 2.7397758960723877,
+    "brier": 0.14604820311069489,
+    "predictive_nll": 2.6530213356018066
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 11,
+    "split": "test",
+    "nll": 2.7564382553100586,
+    "brier": 0.1486203670501709,
+    "predictive_nll": 2.6797754764556885
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 29,
+    "split": "valid",
+    "nll": 3.017345428466797,
+    "brier": 0.16682139039039612,
+    "predictive_nll": 2.9586586952209473
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.0911598205566406,
+    "brier": 0.17202329635620117,
+    "predictive_nll": 3.044041633605957
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.9989116191864014,
+    "brier": 0.164741650223732,
+    "predictive_nll": 2.9372470378875732
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 29,
+    "split": "test",
+    "nll": 3.078951358795166,
+    "brier": 0.17137950658798218,
+    "predictive_nll": 3.031205654144287
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 29,
+    "split": "valid",
+    "nll": 2.8624563217163086,
+    "brier": 0.15517234802246094,
+    "predictive_nll": 2.7880990505218506
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 29,
+    "split": "test",
+    "nll": 2.91152286529541,
+    "brier": 0.1595497578382492,
+    "predictive_nll": 2.8492021560668945
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.9745936393737793,
+    "brier": 0.1626478135585785,
+    "predictive_nll": 2.913661003112793
+  },
+  {
+    "fish": "pooled",
+    "model": "binary",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.0182507038116455,
+    "brier": 0.16691675782203674,
+    "predictive_nll": 2.9666478633880615
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.9760286808013916,
+    "brier": 0.16326884925365448,
+    "predictive_nll": 2.911972761154175
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_binary",
+    "seed": 47,
+    "split": "test",
+    "nll": 3.017609119415283,
+    "brier": 0.16846658289432526,
+    "predictive_nll": 2.9650466442108154
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 47,
+    "split": "valid",
+    "nll": 2.7662668228149414,
+    "brier": 0.14781735837459564,
+    "predictive_nll": 2.6837313175201416
+  },
+  {
+    "fish": "pooled",
+    "model": "subject_categorical",
+    "seed": 47,
+    "split": "test",
+    "nll": 2.7757620811462402,
+    "brier": 0.14994782209396362,
+    "predictive_nll": 2.701735496520996
+  }
+]

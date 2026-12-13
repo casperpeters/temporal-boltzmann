@@ -31,10 +31,17 @@ test = ["pytest>=8", "scipy>=1.11", "ruff==0.17.7"]
 notebooks = ["ipykernel>=6", "nbconvert>=7", "matplotlib>=3.7"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/src", "/tests", "/examples", "/notebooks", "/docs", "/Makefile", "/CITATION.cff", "/CONTRIBUTING.md", "/CHANGELOG.md"]
+include = [
+    "/src", "/tests", "/examples", "/notebooks", "/docs", "/Makefile",
+    "/CITATION.cff", "/CONTRIBUTING.md", "/CHANGELOG.md",
+    "/validation/**/*.py", "/validation/**/*.md", "/validation/results/*.json",
+    "/validation/fish/prediction.png", "/validation/music/results.json",
+    "/validation/motion/SHA256SUMS", "/validation/motion/results/seed_*.json",
+    "/validation/recognition/results.json",
+]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "validation"]
 pythonpath = ["src"]
 
 [tool.ruff]

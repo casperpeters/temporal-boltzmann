@@ -15,7 +15,9 @@ make benchmark
 make notebooks
 ```
 
-On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. Without Make, use `python -m ruff check src tests examples notebooks`, `python -m ruff format --check src tests examples notebooks`, `python -m pytest -q` and `python examples/persistence.py`. The notebook target runs Jupyter in fresh kernels and writes executed copies to `build/notebooks/`.
+On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. Without Make, use `python -m ruff check src tests examples notebooks validation`, `python -m ruff format --check src tests examples notebooks validation`, `python -m pytest -q` and `python examples/persistence.py`. The notebook target runs Jupyter in fresh kernels and writes executed copies to `build/notebooks/`.
+
+`make validation` runs the validation tests and summarizes stored fish and parity results. It does **not** download recordings or refit the benchmarks. See the [validation report](validation/README.md) for reproduction instructions. Write fresh results outside the repository. Keep the original runs, negative results, seeds, splits, metric definitions and source digests intact when adding a comparison.
 
 ## Reporting a bug
 

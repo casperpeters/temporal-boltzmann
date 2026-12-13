@@ -1,5 +1,7 @@
 # Paper-to-code map
 
+For measured results, see the [validation report](../validation/README.md). A benchmark on a related task does not change a paper's implementation status below.
+
 The scope is the selected 30-work review, not a census of the literature. Numbers match that review. **Mechanism** means the named update or distribution is implemented, not that the entire paper was replicated. **Adapted** marks mathematical or algorithmic changes. **Component** means a model or readout inside a larger application. **Experimental** is a design inspired by a lead, not a paper-faithful claim. **Comparator**, **context** and **outside** distinguish useful comparisons from separate research programs.
 
 The executable [training and checkpoint matrix](../tests/test_public_api.py) is organized by configuration rather than paper. Multiple papers can share one implementation, and a single paper can introduce multiple variants. Entries with no implementation are not counted as models. For details see [generative models](generative.md), [classifiers and fields](classifiers.md) and [the stochastic TRBM](trbm.md).

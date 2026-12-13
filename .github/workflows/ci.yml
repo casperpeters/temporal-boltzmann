@@ -54,13 +54,15 @@ jobs:
           python -m pip check
       - name: Check formatting and lint
         run: |
-          python -m ruff check src tests examples notebooks
-          python -m ruff format --check src tests examples notebooks
+          python -m ruff check src tests examples notebooks validation
+          python -m ruff format --check src tests examples notebooks validation
       - name: Test the installed package, not the source tree
         working-directory: ${{ runner.temp }}
         run: |
           python -I -c 'import temporal_boltzmann as tb, torch; print(tb.__file__, torch.__version__)'
           python -I -m pytest -c /dev/null -p no:cacheprovider --import-mode=importlib -q "$GITHUB_WORKSPACE/tests"
+          # Import the validation package for its relative imports, never add src/.
+          python -I -m pytest -c /dev/null -p no:cacheprovider --import-mode=prepend -q -rs "$GITHUB_WORKSPACE/validation"
           python -I "$GITHUB_WORKSPACE/examples/persistence.py"
       - name: Run tutorial notebooks in fresh kernels
         if: matrix.python == '3.12'

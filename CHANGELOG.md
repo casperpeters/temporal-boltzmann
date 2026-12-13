@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add [scientific validation](validation/README.md) for the unchanged alpha: matched historical estimates, FP32 history sensitivity, CPU/CUDA checks, and real-data benchmarks with per-seed results and offline integrity tests. The music and motion experiments did not reproduce published performance. No datasets or fitted weights are distributed.
+
 ## v0.1.0-alpha · 2026-12-13
 
 First public research preview. The Python package version is `0.1.0a0`.

@@ -1,0 +1,168 @@
+[
+  {
+    "fish": 4,
+    "free_history": {
+      "max_abs": 3.212690353393555e-05,
+      "mean_abs": 5.954347415126904e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "same_history": {
+      "max_abs": 3.212690353393555e-05,
+      "mean_abs": 4.2999641181040715e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "same_history_regrouped": {
+      "max_abs": 3.24249267578125e-05,
+      "mean_abs": 4.287131361024876e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "resets": {
+      "35": {
+        "max_abs": 3.2067298889160156e-05,
+        "mean_abs": 5.931845592499485e-08,
+        "over_01": 0,
+        "first_step_over_01": null
+      },
+      "100": {
+        "max_abs": 3.212690353393555e-05,
+        "mean_abs": 5.874208497402833e-08,
+        "over_01": 0,
+        "first_step_over_01": null
+      },
+      "250": {
+        "max_abs": 3.212690353393555e-05,
+        "mean_abs": 5.9600051116603936e-08,
+        "over_01": 0,
+        "first_step_over_01": null
+      }
+    },
+    "grouping_vs_archive": {
+      "max_abs": 3.24249267578125e-05,
+      "mean_abs": 5.96656164475462e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "grouping_vs_alpha": {
+      "max_abs": 3.3974647521972656e-06,
+      "mean_abs": 3.872827392115141e-09,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "cuda32_vs_cpu32": {
+      "max_abs": 1.2516975402832031e-05,
+      "mean_abs": 1.721472209226249e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "double": {
+      "max_abs": 1.587618925213974e-14,
+      "mean_abs": 3.6636583686618066e-17,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "archive32_vs_64": {
+      "max_abs": 3.422310646300497e-05,
+      "mean_abs": 5.754525193248143e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "alpha32_vs_64": {
+      "max_abs": 1.1898533369802955e-05,
+      "mean_abs": 1.7516819973119475e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "cuda64_vs_cpu64": {
+      "max_abs": 1.6431300764452317e-14,
+      "mean_abs": 3.7675028401083344e-17,
+      "over_01": 0,
+      "first_step_over_01": null
+    }
+  },
+  {
+    "fish": 7,
+    "free_history": {
+      "max_abs": 0.9412014484405518,
+      "mean_abs": 0.0005894153728149831,
+      "over_01": 1548,
+      "first_step_over_01": 394
+    },
+    "same_history": {
+      "max_abs": 7.808208465576172e-06,
+      "mean_abs": 1.1047767145555554e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "same_history_regrouped": {
+      "max_abs": 7.808208465576172e-06,
+      "mean_abs": 1.0835033315004239e-08,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "resets": {
+      "15": {
+        "max_abs": 3.325939178466797e-05,
+        "mean_abs": 5.437622974113765e-08,
+        "over_01": 0,
+        "first_step_over_01": null
+      },
+      "100": {
+        "max_abs": 0.060375750064849854,
+        "mean_abs": 4.5177930587669834e-06,
+        "over_01": 8,
+        "first_step_over_01": 398
+      },
+      "250": {
+        "max_abs": 0.9412014484405518,
+        "mean_abs": 0.0004593273042701185,
+        "over_01": 1149,
+        "first_step_over_01": 394
+      }
+    },
+    "grouping_vs_archive": {
+      "max_abs": 0.9892385005950928,
+      "mean_abs": 0.001101129688322544,
+      "over_01": 1936,
+      "first_step_over_01": 395
+    },
+    "grouping_vs_alpha": {
+      "max_abs": 0.9886338710784912,
+      "mean_abs": 0.0005934520740993321,
+      "over_01": 1010,
+      "first_step_over_01": 409
+    },
+    "cuda32_vs_cpu32": {
+      "max_abs": 0.9913040399551392,
+      "mean_abs": 0.0012145397486165166,
+      "over_01": 1840,
+      "first_step_over_01": 401
+    },
+    "double": {
+      "max_abs": 4.6719422774899044e-09,
+      "mean_abs": 8.036927701223432e-13,
+      "over_01": 0,
+      "first_step_over_01": null
+    },
+    "archive32_vs_64": {
+      "max_abs": 0.9918132563460543,
+      "mean_abs": 0.0012609498046699836,
+      "over_01": 1972,
+      "first_step_over_01": 395
+    },
+    "alpha32_vs_64": {
+      "max_abs": 0.9915599962108128,
+      "mean_abs": 0.0009232870147600488,
+      "over_01": 1582,
+      "first_step_over_01": 402
+    },
+    "cuda64_vs_cpu64": {
+      "max_abs": 1.653011394431303e-09,
+      "mean_abs": 3.7079040316939715e-13,
+      "over_01": 0,
+      "first_step_over_01": null
+    }
+  }
+]

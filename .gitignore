@@ -13,3 +13,12 @@ dist/
 .ipynb_checkpoints/
 .jupyter_cache/
 .venv-*/
+validation/**/data/
+validation/**/*.partial
+validation/**/*.npz
+validation/**/*.npy
+validation/**/*.zip
+validation/**/*.h5
+validation/**/*.pkl
+validation/**/*.pickle
+validation/**/*.amc

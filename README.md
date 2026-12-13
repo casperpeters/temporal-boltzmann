@@ -4,7 +4,9 @@
 
 Train a **recurrent temporal restricted Boltzmann machine (RTRBM)** in PyTorch, forecast from a prefix and compare it with static and diagonal-recurrence controls. For small systems you can also compute exact likelihoods to check an implementation.
 
-**Research alpha.** The [paper-to-code map](docs/coverage.md) covers 30 selected works, not 30 reproductions. Tests check equations and behavior on CPU using synthetic data. This release does not establish accuracy on real recordings, GPU support or parity with published benchmarks.
+**Research alpha.** The [paper-to-code map](docs/coverage.md) covers 30 selected works, not 30 reproductions. The [scientific validation report](validation/README.md) evaluates the unchanged alpha on real data and compares it with the original zebrafish implementation. Validation scripts and results are in this checkout, not in the original release assets.
+
+**Numerical caution:** all 72 short CPU/CUDA comparisons passed, but long FP32 filters on one real checkpoint diverged. Use [the FP64 checks](validation/parity/README.md) before relying on long trajectories. On two small [zebrafish panels](validation/fish/RESULTS.md), diagonal recurrence beat full recurrence, reversing the ordering in the synthetic example below.
 
 ![Binary RTRBM filtering: each observation updates a hidden mean through W, and the previous mean changes the next hidden bias through U.](docs/figures/filtering.svg)
 

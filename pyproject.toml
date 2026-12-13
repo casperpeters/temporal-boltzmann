@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "temporal-boltzmann"
-version = "0.1.0a0"
+version = "0.2.0a0"
 authors = [{name = "Casper Peters"}]
 license = "MIT"
 license-files = ["LICENSE"]

@@ -5,11 +5,11 @@ title: "Temporal Boltzmann: Recurrent temporal restricted Boltzmann machines in 
 authors:
   - family-names: Peters
     given-names: Casper
-version: "0.1.0-alpha"
+version: "0.2.0-alpha"
 date-released: "2026-12-13"
 license: MIT
 repository-code: "https://github.com/casperpeters/temporal-boltzmann"
-url: "https://github.com/casperpeters/temporal-boltzmann/releases/tag/v0.1.0-alpha"
+url: "https://github.com/casperpeters/temporal-boltzmann/releases/tag/v0.2.0-alpha"
 abstract: >-
   PyTorch implementations of recurrent temporal restricted Boltzmann machines,
   research extensions and comparison models. Includes numerical tests, small-system

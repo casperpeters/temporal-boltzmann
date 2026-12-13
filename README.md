@@ -1,10 +1,10 @@
 # Temporal Boltzmann
 
-[![CI](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml) · [v0.1.0-alpha](https://github.com/casperpeters/temporal-boltzmann/releases/tag/v0.1.0-alpha) · [MIT](LICENSE) · [Cite this software](CITATION.cff)
+[![CI](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml) · [v0.2.0-alpha](https://github.com/casperpeters/temporal-boltzmann/releases/tag/v0.2.0-alpha) · [MIT](LICENSE) · [Cite this software](CITATION.cff)
 
 Train a **recurrent temporal restricted Boltzmann machine (RTRBM)** in PyTorch, forecast from a prefix and compare it with static and diagonal-recurrence controls. For small systems you can also compute exact likelihoods to check an implementation.
 
-**Research alpha.** The [paper-to-code map](docs/coverage.md) covers 30 selected works, not 30 reproductions. The [scientific validation report](validation/README.md) evaluates the unchanged alpha on real data and compares it with the original zebrafish implementation. Validation scripts and results are in this checkout, not in the original release assets.
+**Research alpha.** The [paper-to-code map](docs/coverage.md) covers 30 selected works, not 30 reproductions. The [scientific validation report](validation/README.md) evaluates **v0.1.0-alpha** on real data and compares it with the original zebrafish implementation. Those results do not validate the new execution modes. The source distribution includes the validation scripts and results; the wheel contains the library.
 
 **Numerical caution:** all 72 short CPU/CUDA comparisons passed, but long FP32 filters on one real checkpoint diverged. Use [the FP64 checks](validation/parity/README.md) before relying on long trajectories. On two small [zebrafish panels](validation/fish/RESULTS.md), diagonal recurrence beat full recurrence, reversing the ordering in the synthetic example below.
 
@@ -15,10 +15,10 @@ Train a **recurrent temporal restricted Boltzmann machine (RTRBM)** in PyTorch, 
 Python 3.10+ and PyTorch 2.4+. PyTorch is the only direct runtime dependency. Start in a fresh virtual environment and install your preferred [PyTorch build](https://pytorch.org/get-started/locally/) first. To install the alpha directly from GitHub:
 
 ```bash
-python -m pip install https://github.com/casperpeters/temporal-boltzmann/releases/download/v0.1.0-alpha/temporal_boltzmann-0.1.0a0-py3-none-any.whl
+python -m pip install https://github.com/casperpeters/temporal-boltzmann/releases/download/v0.2.0-alpha/temporal_boltzmann-0.2.0a0-py3-none-any.whl
 ```
 
-The GitHub tag `v0.1.0-alpha` corresponds to Python version `0.1.0a0`. No PyPI release is needed.
+The GitHub tag `v0.2.0-alpha` corresponds to Python package version `0.2.0a0`. No PyPI release is needed.
 
 ## Tutorials
 
@@ -31,7 +31,7 @@ The notebooks include executed plots. Each runs independently on synthetic data.
 To run them locally, clone the release and install the optional dependencies:
 
 ```bash
-git clone --branch v0.1.0-alpha https://github.com/casperpeters/temporal-boltzmann.git
+git clone --branch v0.2.0-alpha https://github.com/casperpeters/temporal-boltzmann.git
 cd temporal-boltzmann
 python -m venv .venv
 source .venv/bin/activate
@@ -67,7 +67,7 @@ Data are floating tensors **[batch, time, visible]**, one complete sequence per 
 
 ## Choose a model
 
-### Transfer training modes (unreleased; install this checkout, not the alpha wheel)
+### Transfer training modes (new in v0.2.0-alpha)
 
 For new binary transfer research, start with `strict`. Use the same mode, backend and random seeds in both arms of a comparison. The following example accepts a spatial weight matrix `[hidden, visible]` and a floating `x` of shape `[batch, time, visible]` on the same device:
 
@@ -75,7 +75,7 @@ For new binary transfer research, start with `strict`. Use the same mode, backen
 from temporal_boltzmann import TransferRTRBM
 
 model = TransferRTRBM(weights, precision="strict", backend="auto", sparsity="squared_l1")
-print(model.cd_backend)  # resolved for the current device and dtype
+print(model.cd_backend)  # device/dtype eligibility, not per-batch telemetry
 history = model.fit(x, method="cd", k=14, penalty_weight=0.0)
 ```
 
@@ -86,6 +86,8 @@ history = model.fit(x, method="cd", k=14, penalty_weight=0.0)
 | `fast` | As balanced; also use FP16 inputs and FP32 outputs for CD/PCD projection products plus a separate visible-sampling stream. | Exploratory sweeps. Changes draws and potentially later shuffles. Confirm findings in strict mode. |
 
 `backend="auto"` selects Triton for eligible NVIDIA CUDA FP32 CD/PCD (SM80+, no autocast, compatible Triton installed); otherwise `strict` and `balanced` use PyTorch. Explicit `backend="triton"` and `fast` CD/PCD require a supported GPU; `fast` also requires PyTorch ≥2.11. Install the matching CUDA PyTorch build with its Triton dependency. CPU-only imports do not need Triton. Compilation errors are surfaced, not silently retried with another random stream. `precision` is an execution policy, not a dtype conversion or a global determinism setting. It does not change `sample` or `forecast` kernels. Exact likelihood does not use a Gibbs backend. Other model classes are unchanged.
+
+In automatic mode, oversized batches beyond the Triton indexing limit fall back to PyTorch for `strict` and `balanced`. Reduce the batch size for `fast` or an explicit Triton backend.
 
 Sparsity is off by default. Choose `sparsity="l1"`, `"group_lasso"` or `"squared_l1"` and supply a positive `penalty_weight` to enable it. Squared L1 sums squared row norms **without** a ½ factor. It enters the per-frame objective before clipping and Adam. Do not copy coefficients from an external velocity penalty. Save the constructor settings and `cd_backend` with your results: state dictionaries still contain only parameters and buffers. `fit()` creates a fresh optimizer per call.
 

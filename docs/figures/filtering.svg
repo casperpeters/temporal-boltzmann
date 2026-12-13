@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="title1 desc1" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title1">Binary RTRBM: filtering three frames</title><desc id="desc1">Each visible frame v enters a hidden posterior through W. Its deterministic mean r sets the next hidden bias through U. Only earlier frames can affect the current bias.</desc>
+<defs><pattern id="grid1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c3147" stroke-width="0.7"/></pattern><marker id="end1blue" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#67d7f0"/></marker><marker id="end1green" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#57e0bd"/></marker><marker id="end1purple" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#bca9ff"/></marker><marker id="end1gold" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#ffc66c"/></marker><marker id="end1muted" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#adbfd2"/></marker><marker id="end1white" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#f3f7ff"/></marker></defs>
+<rect width="1120" height="390" rx="18" fill="#071322"/><rect width="1120" height="390" rx="18" fill="url(#grid1)"/>
+<text x="46" y="45" fill="#57e0bd" font-size="16" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">01   /   BINARY RTRBM</text>
+<text x="1074" y="45" fill="#adbfd2" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">FILTERING   •   TIME →</text>
+<path d="M310 132L433 132" stroke="#57e0bd" stroke-width="2.3" fill="none" marker-end="url(#end1green)"/>
+<text x="372" y="116" fill="#57e0bd" font-size="21" font-weight="700" text-anchor="middle">U</text>
+<path d="M685 132L808 132" stroke="#57e0bd" stroke-width="2.3" fill="none" marker-end="url(#end1green)"/>
+<text x="747" y="116" fill="#57e0bd" font-size="21" font-weight="700" text-anchor="middle">U</text>
+<path d="M185 238L185 184" stroke="#67d7f0" stroke-width="2.3" fill="none" marker-end="url(#end1blue)"/>
+<text x="209" y="218" fill="#67d7f0" font-size="20" font-weight="700" text-anchor="start">W</text>
+<rect x="60" y="82" width="250" height="100" fill="#0a1626" rx="11"/><rect x="60" y="82" width="250" height="100" rx="11" fill="#57e0bd" fill-opacity="0.09" stroke="#57e0bd" stroke-width="1.6"/>
+<text x="185" y="123" fill="#f3f7ff" font-size="23" font-weight="700" text-anchor="middle">Posterior  r₁</text>
+<text x="185" y="159" fill="#57e0bd" font-size="19" font-weight="400" text-anchor="middle">B₁ = b_init</text>
+<rect x="60" y="239" width="250" height="66" fill="#0a1626" rx="11"/><rect x="60" y="239" width="250" height="66" rx="11" fill="#67d7f0" fill-opacity="0.09" stroke="#67d7f0" stroke-width="1.6"/>
+<text x="185" y="280" fill="#f3f7ff" font-size="22" font-weight="600" text-anchor="middle">Frame  v₁</text>
+<path d="M560 238L560 184" stroke="#67d7f0" stroke-width="2.3" fill="none" marker-end="url(#end1blue)"/>
+<text x="584" y="218" fill="#67d7f0" font-size="20" font-weight="700" text-anchor="start">W</text>
+<rect x="435" y="82" width="250" height="100" fill="#0a1626" rx="11"/><rect x="435" y="82" width="250" height="100" rx="11" fill="#57e0bd" fill-opacity="0.09" stroke="#57e0bd" stroke-width="1.6"/>
+<text x="560" y="123" fill="#f3f7ff" font-size="23" font-weight="700" text-anchor="middle">Posterior  r₂</text>
+<text x="560" y="159" fill="#57e0bd" font-size="19" font-weight="400" text-anchor="middle">B₂ = b + U r₁</text>
+<rect x="435" y="239" width="250" height="66" fill="#0a1626" rx="11"/><rect x="435" y="239" width="250" height="66" rx="11" fill="#67d7f0" fill-opacity="0.09" stroke="#67d7f0" stroke-width="1.6"/>
+<text x="560" y="280" fill="#f3f7ff" font-size="22" font-weight="600" text-anchor="middle">Frame  v₂</text>
+<path d="M935 238L935 184" stroke="#67d7f0" stroke-width="2.3" fill="none" marker-end="url(#end1blue)"/>
+<text x="959" y="218" fill="#67d7f0" font-size="20" font-weight="700" text-anchor="start">W</text>
+<rect x="810" y="82" width="250" height="100" fill="#0a1626" rx="11"/><rect x="810" y="82" width="250" height="100" rx="11" fill="#57e0bd" fill-opacity="0.09" stroke="#57e0bd" stroke-width="1.6"/>
+<text x="935" y="123" fill="#f3f7ff" font-size="23" font-weight="700" text-anchor="middle">Posterior  r₃</text>
+<text x="935" y="159" fill="#57e0bd" font-size="19" font-weight="400" text-anchor="middle">B₃ = b + U r₂</text>
+<rect x="810" y="239" width="250" height="66" fill="#0a1626" rx="11"/><rect x="810" y="239" width="250" height="66" rx="11" fill="#67d7f0" fill-opacity="0.09" stroke="#67d7f0" stroke-width="1.6"/>
+<text x="935" y="280" fill="#f3f7ff" font-size="22" font-weight="600" text-anchor="middle">Frame  v₃</text>
+<text x="46" y="356" fill="#57e0bd" font-size="21" font-weight="600" text-anchor="start" font-family="DejaVu Sans Mono, monospace">r = sigmoid(B + Wv)</text>
+<text x="1074" y="355" fill="#adbfd2" font-size="19" font-weight="400" text-anchor="end">Each mean uses its current frame. It is not a forecast.</text>
+</svg>

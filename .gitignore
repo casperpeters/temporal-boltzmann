@@ -10,3 +10,6 @@ dist/
 *.pt
 *.pth
 .env
+.ipynb_checkpoints/
+.jupyter_cache/
+.venv-*/

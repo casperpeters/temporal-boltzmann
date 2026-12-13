@@ -1,22 +1,43 @@
 # Temporal Boltzmann
 
-PyTorch implementations of the **recurrent temporal restricted Boltzmann machine (RTRBM)**, its extensions and selected comparison models. The same binary sequence can be used to check an exact likelihood, fit an approximate model, generate from a prefix and test whether full recurrence beats simple persistence.
+[![CI](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/casperpeters/temporal-boltzmann/actions/workflows/ci.yml) · [v0.1.0-alpha](https://github.com/casperpeters/temporal-boltzmann/releases/tag/v0.1.0-alpha) · [MIT](LICENSE) · [Cite this software](CITATION.cff)
 
-This is research code, not a reproduction of published benchmarks. The [literature map](docs/coverage.md) distinguishes implemented equations, adaptations, proposed experiments and architectures that simply use an RTRBM. It covers the selected bibliography, not every model ever published.
+Train a **recurrent temporal restricted Boltzmann machine (RTRBM)** in PyTorch, forecast from a prefix and compare it with static and diagonal-recurrence controls. For small systems you can also compute exact likelihoods to check an implementation.
+
+**Research alpha.** The [paper-to-code map](docs/coverage.md) covers 30 selected works, not 30 reproductions. Tests check equations and behavior on CPU using synthetic data. This release does not establish accuracy on real recordings, GPU support or parity with published benchmarks.
+
+![Binary RTRBM filtering: each observation updates a hidden mean through W, and the previous mean changes the next hidden bias through U.](docs/figures/filtering.svg)
 
 ## Install
 
-Python 3.10+ and PyTorch 2.4+. PyTorch is the only direct runtime dependency. Install the desired [PyTorch build](https://pytorch.org/get-started/locally/) first if you need a specific CPU or CUDA environment. From an account with repository access:
+Python 3.10+ and PyTorch 2.4+. PyTorch is the only direct runtime dependency. Start in a fresh virtual environment and install your preferred [PyTorch build](https://pytorch.org/get-started/locally/) first. To install the alpha directly from GitHub:
 
 ```bash
-gh repo clone casperpeters/temporal-boltzmann
+python -m pip install https://github.com/casperpeters/temporal-boltzmann/releases/download/v0.1.0-alpha/temporal_boltzmann-0.1.0a0-py3-none-any.whl
+```
+
+The GitHub tag `v0.1.0-alpha` corresponds to Python version `0.1.0a0`. No PyPI release is needed.
+
+## Tutorials
+
+The notebooks include executed plots. Each runs independently on synthetic data.
+
+1. [Forecast from a prefix](notebooks/01-forecasting.ipynb): fit a binary model, test for future leakage and score each horizon.
+2. [Compare recurrence controls](notebooks/02-recurrence-controls.ipynb): retrain three models with paired initialization seeds on one split.
+3. [Transfer or learn continuous hidden states](notebooks/03-continuous-hidden.ipynb): compare the binary transfer path with an experimental dReLU recurrence.
+
+To run them locally, clone the release and install the optional dependencies:
+
+```bash
+git clone --branch v0.1.0-alpha https://github.com/casperpeters/temporal-boltzmann.git
 cd temporal-boltzmann
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[test]'
+python -m pip install -e '.[test,notebooks]' jupyterlab
+jupyter lab notebooks/
 ```
 
-For runtime only, use `python -m pip install .`. No PyPI release is required.
+For a noninteractive run use `make notebooks`. On Windows, use `.venv\Scripts\Activate.ps1` in PowerShell instead of `source`.
 
 ## First experiment
 
@@ -43,6 +64,19 @@ Data are floating tensors **[batch, time, visible]**, one complete sequence per 
 `method="exact"` enumerates discrete states and is restricted to small systems. For larger inputs use `model.fit(x, method="cd", k=5)` or persistent `method="pcd"`. CD objectives are **not likelihoods**. Forecasts are finite-chain Gibbs draws, even after exact training.
 
 ## Choose a model
+
+![History paths in a CRBM, stochastic TRBM, RTRBM and RNN-RBM: observed frames, sampled binary state, posterior mean and separate RNN state, respectively.](docs/figures/state-paths.svg)
+
+| Implementation status | Examples | What it means |
+|---|---|---|
+| Published mechanism | `RTRBM`, `LSTMRTRBM`, `RTMRBM`, `RTVarianceGaussianRBM`, `GatedSCRBM` | Implements the specified equations, not the complete training protocol or reported results. |
+| Adaptation or component | `SRTRBM`, `SSRTRBM`, `TransferRTRBM`, `HDRBM`, `AdaptiveRTDBN`, `ARTRBM`, `RTDFHead` | Changes a constraint or update, or provides part of a larger system. |
+| Experimental | `RTRBM(4, 3, hidden="drelu")`, `recurrence="attention"`, `DenoisingRTDBN` | Research designs tested here, not attributed to the cited authors as verified recurrent implementations. |
+| Controls and comparators | `RBM`, `recurrence="diagonal"`, `TRBM`, `CRBM`, `EchoStateCRBM` | Baselines and alternative state mechanisms, not all RTRBM variants. |
+
+The [coverage map](docs/coverage.md) lists the source, differences and tests for each entry. In particular, transferring a static spatial matrix into a binary model is **not** the same as fitting recurrent dReLU units.
+
+### By task
 
 | Question | Entry point |
 |---|---|
@@ -77,3 +111,7 @@ A single seeded CPU run of the example (PyTorch 2.11.0, noisy rotating bits, 64 
 | Full recurrence | 1.2680 | 0.1443 / 0.1788 / 0.1980 |
 
 The data generator deliberately rotates information between channels. This is a sanity check, not evidence that a fitted edge is causal or that this ranking generalizes to a biological recording. No pretrained weights or real datasets are bundled.
+
+## Citation and contributions
+
+Please cite the [software version](CITATION.cff) and the original papers behind the models you use. For the original RTRBM see [Sutskever, Hinton & Taylor (2008)](https://proceedings.neurips.cc/paper/2008/file/9ad6aaed513b73148b7d49f70afcfb32-Paper.pdf). See [contribution guidelines](CONTRIBUTING.md) for testing and reporting conventions and the [changelog](CHANGELOG.md) for release notes.

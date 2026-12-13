@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="486" viewBox="0 0 1120 486" role="img" aria-labelledby="title2 desc2" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title2">What crosses time?</title><desc id="desc2">A CRBM uses previous observations. A stochastic TRBM carries a binary hidden state. An RTRBM passes a posterior mean. An RNN-RBM has a separate deterministic RNN.</desc>
+<defs><pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c3147" stroke-width="0.7"/></pattern><marker id="end2blue" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#67d7f0"/></marker><marker id="end2green" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#57e0bd"/></marker><marker id="end2purple" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#bca9ff"/></marker><marker id="end2gold" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#ffc66c"/></marker><marker id="end2muted" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#adbfd2"/></marker><marker id="end2white" markerWidth="7" markerHeight="7" orient="auto" refX="6.8" refY="3.5"><path d="M0 0L7 3.5L0 7Z" fill="#f3f7ff"/></marker></defs>
+<rect width="1120" height="486" rx="18" fill="#071322"/><rect width="1120" height="486" rx="18" fill="url(#grid2)"/>
+<text x="46" y="45" fill="#bca9ff" font-size="16" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">02   /   WHAT CROSSES TIME?</text>
+<text x="1074" y="45" fill="#adbfd2" font-size="16" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, monospace">HISTORY → CURRENT SLICE</text>
+<path d="M584 108L693 108" stroke="#67d7f0" stroke-width="2.3" fill="none" marker-end="url(#end2blue)"/>
+<text x="46" y="116" fill="#67d7f0" font-size="23" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">CRBM</text>
+<rect x="212" y="77" width="372" height="62" fill="#0a1626" rx="11"/><rect x="212" y="77" width="372" height="62" rx="11" fill="#67d7f0" fill-opacity="0.09" stroke="#67d7f0" stroke-width="1.6"/>
+<rect x="696" y="77" width="378" height="62" fill="#0a1626" rx="11"/><rect x="696" y="77" width="378" height="62" rx="11" fill="#67d7f0" fill-opacity="0.09" stroke="#67d7f0" stroke-width="1.6"/>
+<text x="398" y="115" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Earlier observed frames</text>
+<text x="885" y="115" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Visible + hidden biases</text>
+<path d="M584 198L693 198" stroke="#ffc66c" stroke-width="2.3" fill="none" marker-end="url(#end2gold)"/>
+<text x="46" y="206" fill="#ffc66c" font-size="23" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">TRBM</text>
+<rect x="212" y="167" width="372" height="62" fill="#0a1626" rx="11"/><rect x="212" y="167" width="372" height="62" rx="11" fill="#ffc66c" fill-opacity="0.09" stroke="#ffc66c" stroke-width="1.6"/>
+<rect x="696" y="167" width="378" height="62" fill="#0a1626" rx="11"/><rect x="696" y="167" width="378" height="62" rx="11" fill="#ffc66c" fill-opacity="0.09" stroke="#ffc66c" stroke-width="1.6"/>
+<text x="398" y="205" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Binary hidden state</text>
+<text x="885" y="205" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Hidden bias</text>
+<path d="M584 288L693 288" stroke="#57e0bd" stroke-width="2.3" fill="none" marker-end="url(#end2green)"/>
+<text x="46" y="296" fill="#57e0bd" font-size="23" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">RTRBM</text>
+<rect x="212" y="257" width="372" height="62" fill="#0a1626" rx="11"/><rect x="212" y="257" width="372" height="62" rx="11" fill="#57e0bd" fill-opacity="0.09" stroke="#57e0bd" stroke-width="1.6"/>
+<rect x="696" y="257" width="378" height="62" fill="#0a1626" rx="11"/><rect x="696" y="257" width="378" height="62" rx="11" fill="#57e0bd" fill-opacity="0.09" stroke="#57e0bd" stroke-width="1.6"/>
+<text x="398" y="295" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Posterior hidden mean</text>
+<text x="885" y="295" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Hidden bias</text>
+<path d="M584 378L693 378" stroke="#bca9ff" stroke-width="2.3" fill="none" marker-end="url(#end2purple)"/>
+<text x="46" y="386" fill="#bca9ff" font-size="23" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, monospace">RNN-RBM</text>
+<rect x="212" y="347" width="372" height="62" fill="#0a1626" rx="11"/><rect x="212" y="347" width="372" height="62" rx="11" fill="#bca9ff" fill-opacity="0.09" stroke="#bca9ff" stroke-width="1.6"/>
+<rect x="696" y="347" width="378" height="62" fill="#0a1626" rx="11"/><rect x="696" y="347" width="378" height="62" rx="11" fill="#bca9ff" fill-opacity="0.09" stroke="#bca9ff" stroke-width="1.6"/>
+<text x="398" y="385" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Separate RNN state</text>
+<text x="885" y="385" fill="#f3f7ff" font-size="20" font-weight="500" text-anchor="middle">Visible + hidden biases</text>
+<text x="46" y="456" fill="#adbfd2" font-size="18" font-weight="400" text-anchor="start">Default pathways shown. The two-bias RTRBM also feeds the posterior mean into the visible bias.</text>
+</svg>

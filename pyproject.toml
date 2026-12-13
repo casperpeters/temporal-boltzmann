@@ -1,17 +1,37 @@
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
 name = "temporal-boltzmann"
-version = "0.1.0"
+version = "0.1.0a0"
+authors = [{name = "Casper Peters"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["rtrbm", "pytorch", "energy-based-models", "time-series"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 description = "PyTorch research models for recurrent temporal restricted Boltzmann machines"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["torch>=2.4"]
 
+[project.urls]
+Repository = "https://github.com/casperpeters/temporal-boltzmann"
+Documentation = "https://github.com/casperpeters/temporal-boltzmann/blob/main/docs/coverage.md"
+Issues = "https://github.com/casperpeters/temporal-boltzmann/issues"
+Releases = "https://github.com/casperpeters/temporal-boltzmann/releases"
+
 [project.optional-dependencies]
-test = ["pytest>=8", "scipy>=1.11", "ruff>=0.9"]
+test = ["pytest>=8", "scipy>=1.11", "ruff==0.17.7"]
+notebooks = ["ipykernel>=6", "nbconvert>=7", "matplotlib>=3.7"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/notebooks", "/docs", "/Makefile", "/CITATION.cff", "/CONTRIBUTING.md", "/CHANGELOG.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

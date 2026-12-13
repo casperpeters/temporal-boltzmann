@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add `precision="strict"` (default), `"balanced"` and `"fast"` to binary `TransferRTRBM`, with lazy optional Triton acceleration and an explicit PyTorch reference path. `sparsity` can now be chosen at construction; a positive `penalty_weight` with no penalty selected raises instead of silently doing nothing.
+
 - Add [scientific validation](validation/README.md) for the unchanged alpha: matched historical estimates, FP32 history sensitivity, CPU/CUDA checks, and real-data benchmarks with per-seed results and offline integrity tests. The music and motion experiments did not reproduce published performance. No datasets or fitted weights are distributed.
 
 ## v0.1.0-alpha · 2026-12-13

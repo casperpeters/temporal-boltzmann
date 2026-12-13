@@ -171,9 +171,12 @@ class RTRBM(nn.Module):
             :, x.size(1) :
         ]
 
+    def _negative(self, start, w, b, a, k):
+        return self.units.chain(start, w, b, a, k)
+
     def _contrast(self, x, k, start, covariates=None):
         v, _, b, a, w = self._run(x, covariates=covariates)
-        negative = self.units.chain(start, w, b, a, k)
+        negative = self._negative(start, w, b, a, k)
         # BPTT through the observed prefix in BOTH terms, never Gibbs samples.
         loss = (self.units.score(negative, w, b, a) - self.units.score(v, w, b, a)).mean()
         return loss, negative

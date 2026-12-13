@@ -67,6 +67,30 @@ Data are floating tensors **[batch, time, visible]**, one complete sequence per 
 
 ## Choose a model
 
+### Transfer training modes (unreleased; install this checkout, not the alpha wheel)
+
+For new binary transfer research, start with `strict`. Use the same mode, backend and random seeds in both arms of a comparison. The following example accepts a spatial weight matrix `[hidden, visible]` and a floating `x` of shape `[batch, time, visible]` on the same device:
+
+```python
+from temporal_boltzmann import TransferRTRBM
+
+model = TransferRTRBM(weights, precision="strict", backend="auto", sparsity="squared_l1")
+print(model.cd_backend)  # resolved for the current device and dtype
+history = model.fit(x, method="cd", k=14, penalty_weight=0.0)
+```
+
+| `precision` | Training behavior | Use |
+|---|---|---|
+| `strict` | Preserve frame-by-frame projection order and PyTorch draws. On supported GPUs, fuse bias and sigmoid. | Default. Use `backend="torch"` to disable Triton. Not a cross-platform bitwise guarantee. |
+| `balanced` | Batch input projections across observed time and broadcast visible biases. Keep model dtype and PyTorch draws. | Routine development. Summation order can change long trajectories. |
+| `fast` | As balanced; also use FP16 inputs and FP32 outputs for CD/PCD projection products plus a separate visible-sampling stream. | Exploratory sweeps. Changes draws and potentially later shuffles. Confirm findings in strict mode. |
+
+`backend="auto"` selects Triton for eligible NVIDIA CUDA FP32 CD/PCD (SM80+, no autocast, compatible Triton installed); otherwise `strict` and `balanced` use PyTorch. Explicit `backend="triton"` and `fast` CD/PCD require a supported GPU; `fast` also requires PyTorch ≥2.11. Install the matching CUDA PyTorch build with its Triton dependency. CPU-only imports do not need Triton. Compilation errors are surfaced, not silently retried with another random stream. `precision` is an execution policy, not a dtype conversion or a global determinism setting. It does not change `sample` or `forecast` kernels. Exact likelihood does not use a Gibbs backend. Other model classes are unchanged.
+
+Sparsity is off by default. Choose `sparsity="l1"`, `"group_lasso"` or `"squared_l1"` and supply a positive `penalty_weight` to enable it. Squared L1 sums squared row norms **without** a ½ factor. It enters the per-frame objective before clipping and Adam. Do not copy coefficients from an external velocity penalty. Save the constructor settings and `cd_backend` with your results: state dictionaries still contain only parameters and buffers. `fit()` creates a fresh optimizer per call.
+
+### Model families
+
 ![History paths in a CRBM, stochastic TRBM, RTRBM and RNN-RBM: observed frames, sampled binary state, posterior mean and separate RNN state, respectively.](docs/figures/state-paths.svg)
 
 | Implementation status | Examples | What it means |

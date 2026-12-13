@@ -2,7 +2,7 @@
 
 import torch
 
-from .core import RTRBM, positive
+from .core import RTRBM, Trace, positive
 from .units import DirectGaussian
 
 
@@ -63,22 +63,88 @@ class LSTMRTRBM(RTRBM):
 
 
 class TransferRTRBM(RTRBM):
-    """Transfer a static assembly matrix [hidden,visible], not the hidden law."""
+    """Binary transfer of [hidden,visible] weights. Default: strict, automatic CD backend.
 
-    def __init__(self, weights, *, device=None):
+    `balanced` batches observed projections. `fast` also changes CD/PCD projection
+    precision and visible draws. Neither option changes the optimizer or penalty.
+    Save precision, backend and sparsity with, not inside, the state_dict.
+    """
+
+    def __init__(self, weights, *, device=None, precision="strict", backend="auto", sparsity=None):
+        if precision not in ("strict", "balanced", "fast"):
+            raise ValueError("precision must be strict, balanced or fast")
+        if backend not in ("auto", "torch", "triton"):
+            raise ValueError("backend must be auto, torch or triton")
+        if precision == "fast" and backend == "torch":
+            raise ValueError("fast CD requires the Triton backend")
         if (
             weights.ndim != 2
             or not weights.is_floating_point()
             or not torch.isfinite(weights).all()
         ):
             raise ValueError("expected finite floating [hidden,visible] weights")
-        super().__init__(weights.size(1), weights.size(0), device=device or weights.device)
+        super().__init__(
+            weights.size(1), weights.size(0), device=device or weights.device, sparsity=sparsity
+        )
+        self.precision = precision
+        self.backend = backend
         self.to(dtype=weights.dtype)
         with torch.no_grad():
             self.W.copy_(weights)
 
+    @property
+    def cd_backend(self):
+        """Resolve for the current device and dtype, including after .to()."""
+        from ._transfer import resolve
+
+        return resolve(self.W, self.precision, self.backend)
+
+    @torch.no_grad()
+    def _check(self, x):
+        if not x.is_cuda or self.W.dtype != torch.float32:
+            return super()._check(x)
+        if x.ndim != 3 or not x.numel() or x.shape[-1] != self.n_visible:
+            raise ValueError("expected nonempty (batch, time, n_visible)")
+        if x.dtype != self.W.dtype or x.device != self.W.device:
+            raise ValueError("inputs must match model dtype and device")
+        # aminmax propagates NaN. Both inequalities must hold before any update.
+        low, high = torch.aminmax(x)
+        if not ((low >= 0) & (high <= 1)):
+            raise ValueError("Bernoulli data must be finite and in [0,1]")
+
+    def _run(self, x, extra=0, k=1, covariates=None):
+        if self.precision == "strict" or extra or covariates is not None:
+            return super()._run(x, extra, k, covariates)
+        self._check(x)
+        w, u = self._weights()
+        projected = x @ w.T
+        means = []
+        biases = []
+        bias = self.b_init.expand(len(x), -1)
+        for t, frame in enumerate(projected.unbind(1)):
+            if t:
+                bias = self.b + means[-1] @ u.T
+            means.append((frame + bias).sigmoid())
+            biases.append(bias)
+        return Trace(x, torch.stack(means, 1), torch.stack(biases, 1), self.a.expand_as(x), w)
+
+    def _negative(self, start, w, b, a, k):
+        if self.cd_backend == "torch":
+            return super()._negative(start, w, b, a, k)
+        from ._transfer_cuda import chain
+
+        pitch = ((self.n_visible + 15) // 16) * 16
+        if start.size(0) * start.size(1) * pitch >= 2**31:
+            if self.precision == "fast" or self.backend == "triton":
+                raise ValueError("Triton index range exceeded; reduce the batch size")
+            return super()._negative(start, w, b, a, k)
+        with torch.cuda.device(w.device):
+            return chain(start, w, b, self.a.contiguous(), k, self.precision)
+
     def fit(self, x, *, w_lr_scale=0.01, **kwargs):
         """Default spatial learning rate is one hundredth of the temporal rate."""
+        if kwargs.get("penalty_weight", 0) > 0 and self.sparsity is None:
+            raise ValueError("Select sparsity before setting a positive penalty_weight")
         return super().fit(x, w_lr_scale=w_lr_scale, **kwargs)
 
 
